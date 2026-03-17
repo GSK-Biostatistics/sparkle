@@ -1,0 +1,21 @@
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>/404.html</loc></url>
+<url><loc>/LICENSE.html</loc></url>
+<url><loc>/articles/index.html</loc></url>
+<url><loc>/articles/using_sparkle.html</loc></url>
+<url><loc>/authors.html</loc></url>
+<url><loc>/index.html</loc></url>
+<url><loc>/news/index.html</loc></url>
+<url><loc>/reference/add_comment_to_docx_container.html</loc></url>
+<url><loc>/reference/add_sparkle.html</loc></url>
+<url><loc>/reference/check_valid_comment_p_node.html</loc></url>
+<url><loc>/reference/comment_utils.html</loc></url>
+<url><loc>/reference/docx_container.html</loc></url>
+<url><loc>/reference/index.html</loc></url>
+<url><loc>/reference/load_template_docx.html</loc></url>
+<url><loc>/reference/read_comments.html</loc></url>
+<url><loc>/reference/style_add.html</loc></url>
+<url><loc>/reference/style_get.html</loc></url>
+<url><loc>/reference/style_make.html</loc></url>
+</urlset>
+
