@@ -143,7 +143,7 @@ alt_officer_save_steps <- function(x){
 
   xml_str <- getFromNamespace("xml_document_to_chrs", asNamespace("officer"))(x$doc_obj$get())
   xml_str <- getFromNamespace("convert_custom_styles_in_wml", asNamespace("officer"))(xml_str, current_doc_styles)
-  x <- getFromNamespace("guess_and_set_even_and_odd_headers", asNamespace("officer"))(x, xml_str)
+  x <- guess_and_set_even_and_odd_headers(x, xml_str)
   x <- getFromNamespace("replace_xml_body_from_chr",asNamespace("officer"))(x, xml_str)
 
   getFromNamespace("process_links", asNamespace("officer"))(x$doc_obj, type = "wml")
@@ -166,4 +166,17 @@ alt_officer_save_steps <- function(x){
   x$footnotes$save()
   x$rel$write(file.path(x$package_dir, "_rels", ".rels"))
 
+}
+# taken from officer, removed in v0.5.4 https://github.com/davidgohel/officer/blob/0d2bc8afcba3259e77cbdf90dc320427209fa3ba/R/docx_section.R#L274
+guess_and_set_even_and_odd_headers <- function(x, xml_str) {
+  test_even <- any(grepl(
+    "(headerReference|footerReference)([^>]+)(w:type=\"even\")",
+    xml_str
+  ))
+  if (test_even) {
+    x$settings$even_and_odd_headers <- TRUE
+  } else {
+    x$settings$even_and_odd_headers <- FALSE
+  }
+  x
 }

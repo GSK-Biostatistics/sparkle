@@ -1,7 +1,7 @@
 Package: sparkle
 Type: Package
 Title: In-text Value Addition at Word Comments
-Version: 0.4.0
+Version: 0.4.1
 Authors@R: c( 
     person("Ellis", "Hughes", role = c("aut","cre"), email = "ellis.h.hughes@gsk.com", comment = c(ORCID = "0000-0003-0637-4436")),
     person("GlaxoSmithKline Research & Development Limited", role = c("cph", "fnd")),

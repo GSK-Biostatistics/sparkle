@@ -1,4 +1,7 @@
-# sparkle
+# sparkle 0.4.1
+* Handle officer update which removed `guess_and_set_even_and_odd_headers` function
+
+# sparkle 0.4.0
 * Open Source the package
 
 # sparkle 0.3.4
