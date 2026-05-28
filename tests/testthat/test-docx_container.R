@@ -112,3 +112,26 @@ test_that("Saving docx works - no comments", {
   expect_true(file.exists(new_doc_path))
 
 })
+
+test_that("Saving docx works - with sparkled comments", {
+
+  docx_path <- testthat::test_path("test_resources/basic_sparkle_doc_with_comments.docx")
+
+  suppressWarnings({
+    doc <- load_docx(docx_path)
+
+    for(comment_i in comments_df(doc)$comment_id){
+      doc <- add_sparkle(docx = doc, comment_id = comment_i, value = "1")
+    }
+
+  })
+
+  new_doc_path <- tempfile(fileext = ".docx")
+
+  expect_false(file.exists(new_doc_path))
+
+  save_docx(doc, new_doc_path, internal_save_method = FALSE)
+
+  expect_true(file.exists(new_doc_path))
+
+})

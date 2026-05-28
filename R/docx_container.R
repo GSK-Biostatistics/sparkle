@@ -43,13 +43,19 @@ reload_docx <- function(docx, warn = TRUE) {
 #'
 #' @rdname docx_container
 #' @export
-save_docx <- function(docx, path, update_on_open = TRUE){
+save_docx <- function(docx, path, update_on_open = TRUE, internal_save_method = TRUE){
   check_file_ext(path, "docx")
 
-  ## write docx to file
-  alt_officer_save_steps(docx$rdocx)
-
   temp_word_unzip <- docx$rdocx$package_dir
+
+  ## write docx to file
+  if(internal_save_method){
+    alt_officer_save_steps(docx$rdocx)
+  }else{
+    officer:::print.rdocx(docx$rdocx,target = path)
+    unpack_folder(path, temp_word_unzip)
+  }
+
 
   if (length(docx$comment_xml) > 0){
     write_xml(x = docx$comment_xml, file = file.path(temp_word_unzip, "word", "comments.xml"))
