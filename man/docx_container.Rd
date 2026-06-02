@@ -13,17 +13,19 @@ reload_docx(docx, warn = TRUE)
 save_docx(docx, path, update_on_open = TRUE)
 }
 \arguments{
-\item{path}{output path of file to be saved}
+\item{path}{output path of the `.docx` file to be saved}
 
 \item{warn}{warn if the document does not have comments}
 
 \item{docx}{a `docx_container`}
 
-\item{update_on_open}{Boolean, indicate if the reference fields should
-autimatically update on opening of the document. Defaults to TRUE.}
+\item{update_on_open}{logical; if `TRUE` (default) reference fields are set
+to update automatically on opening the 'Word' document.}
 }
 \value{
 a new `docx_container`
+
+Saves the docx to the path specified and returns the output `path`, invisibly.
 }
 \description{
 Load in the docx file and associated metadata. Returns

@@ -1,13 +1,14 @@
-
 #' Load template document
 #'
-#' Load a template document with as many Insert paragraphs as
-#' there are strings in comment.
+#' Load a template 'Word' document with as many Insert paragraphs as
+#' there are strings in `comment`.
 #'
-#' @param comment comment
-#' @param acronyms acronyms. If set this will add a table in the beginning of the document
+#' @param comment character vector of comment texts; one Insert paragraph is
+#'   created per element.
+#' @param acronyms named character vector of acronyms. If provided, an
+#'   abbreviations table is added at the beginning of the document.
 #'
-#' @return a docx_container with the comments
+#' @returns a `docx_container` with the comments
 #'
 #' @export
 load_template_docx <- function(comment, acronyms = NULL) {

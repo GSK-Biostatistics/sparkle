@@ -14,18 +14,24 @@ add_comment_to_docx_container(
 )
 }
 \arguments{
-\item{docx}{docx container}
+\item{docx}{a `docx_container`}
 
-\item{text}{character: comment body text.}
+\item{text}{character vector of comment body text.}
 
 \item{author}{Author name}
 
-\item{initials}{Author Initials}
+\item{initials}{Author initials}
+
+\item{comment_id}{integer comment id to assign; defaults to the next
+available id in the document.}
+
+\item{escape}{logical; if `TRUE` (default) the text is escaped and wrapped
+in the required 'OOXML' markup before insertion.}
 }
 \value{
-new comment id number
+a named list with elements `id` (the integer comment id) and `node`
+  (the `xml_node` of the newly created comment).
 }
 \description{
-Insert comment metadata into word doc comments xml
+Insert comment metadata into a 'Word' document's \file{comments.xml}.
 }
-\keyword{internal}

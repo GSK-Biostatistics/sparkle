@@ -3,3 +3,5 @@
 ^~$.docx$
 ^LICENSE\.md$
 ^\.github$
+^[.]?air[.]toml$
+^\.vscode$

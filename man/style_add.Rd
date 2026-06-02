@@ -14,20 +14,26 @@ style_add(
 )
 }
 \arguments{
-\item{docx}{a docx_container object, as created by [load_docx()]}
+\item{docx}{a `docx_container` object, as created by [load_docx()]}
 
-\item{...}{variable number of objects that can be converted to styles with [style_make()]}
+\item{...}{variable number of objects that can be converted to styles with
+[style_make()]}
 
 \item{styles}{a list of [docx_style] objects, probably made by [style_make()]}
 
-\item{replace}{if TRUE the style is added even if it already exist in the document}
+\item{replace}{if `TRUE` the style is added even if it already exists in the
+'Word' document}
 
-\item{verbose}{if TRUE the function is chatty}
+\item{verbose}{if `TRUE` the function is chatty}
 
 \item{error_call}{The execution environment of a currently
 running function, e.g. \code{caller_env()}. The function will be
 mentioned in error messages as the source of the error. See the
 \code{call} argument of \code{\link[rlang:abort]{abort()}} for more information.}
+}
+\value{
+the `docx_container`, invisibly, with the styles written to the
+  underlying 'Word' document.
 }
 \description{
 Add styles

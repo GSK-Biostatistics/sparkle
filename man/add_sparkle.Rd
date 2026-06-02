@@ -64,11 +64,20 @@ identify what content to add. The first argument is "comment", which is the
 \item{force_repolishing}{If content hash matches previously inserted content hash, should re-polishing occur?}
 }
 \value{
-a `docx_container` with sparkle
+a `docx_container` with sparkled content.
 }
 \description{
 Given the comment, polish and insert the object at the given location in the
 document.
+}
+\details{
+\code{add_sparkle()} is the main function for adding content at comments,
+adding one at a time.
+
+\code{add_sparkles_pattern()} iterates over the comments in `docx_container`,
+looking for comments where the document text matches \code{docx_text_pattern}, calling
+\code{comment_text_func} to generate content and inserting it at each
+matching comment location.
 }
 \examples{
 

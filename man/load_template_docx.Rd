@@ -7,14 +7,16 @@
 load_template_docx(comment, acronyms = NULL)
 }
 \arguments{
-\item{comment}{comment}
+\item{comment}{character vector of comment texts; one Insert paragraph is
+created per element.}
 
-\item{acronyms}{acronyms. If set this will add a table in the beginning of the document}
+\item{acronyms}{named character vector of acronyms. If provided, an
+abbreviations table is added at the beginning of the document.}
 }
 \value{
-a docx_container with the comments
+a `docx_container` with the comments
 }
 \description{
-Load a template document with as many Insert paragraphs as
-there are strings in comment.
+Load a template 'Word' document with as many Insert paragraphs as
+there are strings in `comment`.
 }

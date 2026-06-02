@@ -1,7 +1,7 @@
 Package: sparkle
 Type: Package
-Title: In-text Value Addition at Word Comments
-Version: 0.4.1
+Title: In-text Value Addition at 'Word' Comments
+Version: 0.4.2
 Authors@R: c( 
     person("Ellis", "Hughes", role = c("aut","cre"), email = "ellis.h.hughes@gsk.com", comment = c(ORCID = "0000-0003-0637-4436")),
     person("GlaxoSmithKline Research & Development Limited", role = c("cph", "fnd")),
@@ -10,7 +10,9 @@ Authors@R: c(
   )
 Description: Insert displays into 'Microsoft Word' documents at specific
     locations based on comments. Using keywords and comments, users can uniquely
-    identify both where and what to add to the word document.     
+    identify both where and what to add to the 'Word' document.  Uses the 
+    {polish} package and the polish_contents_word method to convert R objects to
+    'OOXML' to embed in 'Word' documents.
 License: Apache License (>= 2)
 Encoding: UTF-8
 LazyData: true

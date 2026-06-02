@@ -34,9 +34,11 @@ reload_docx <- function(docx, warn = TRUE) {
 #' Save docx container
 #'
 #' @param docx a `docx_container`
-#' @param path output path of file to be saved
-#' @param update_on_open Boolean, indicate if the reference fields should
-#'   autimatically update on opening of the document. Defaults to TRUE.
+#' @param path output path of the `.docx` file to be saved
+#' @param update_on_open logical; if `TRUE` (default) reference fields are set
+#'   to update automatically on opening the 'Word' document.
+#'
+#' @returns Saves the docx to the path specified and returns the output `path`, invisibly.
 #'
 #' @importFrom xml2 write_xml
 #' @importFrom officer unpack_folder pack_folder

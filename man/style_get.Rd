@@ -7,9 +7,13 @@
 style_get(docx, id)
 }
 \arguments{
-\item{docx}{a docx_container}
+\item{docx}{a `docx_container`}
 
-\item{id}{id of the style}
+\item{id}{id of the style to extract}
+}
+\value{
+an `xml_node` for the matching style, or an `xml_missing` node if
+  no style with that id exists.
 }
 \description{
 Extract a style
